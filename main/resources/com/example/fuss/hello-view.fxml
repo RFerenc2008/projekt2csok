@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<VBox alignment="BOTTOM_LEFT" spacing="20.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.fuss.HelloController">
+    <padding>
+        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+    </padding>
+   <children>
+      <Label text="Játékos kereső">
+         <font>
+            <Font name="System Bold" size="24.0" />
+         </font>
+      </Label>
+      <HBox spacing="20.0">
+         <children>
+            <Label text="Fájl: fut.txt">
+               <font>
+                  <Font size="18.0" />
+               </font>
+            </Label>
+            <Button fx:id="keresButton" mnemonicParsing="false" onAction="#betoltes" prefWidth="290.0" style="-fx-background-color: #008000;" text="Adatok betöltése" textFill="WHITE" HBox.hgrow="ALWAYS">
+               <font>
+                  <Font size="14.0" />
+               </font>
+            </Button>
+         </children>
+      </HBox>
+      <VBox alignment="CENTER_LEFT" spacing="10.0">
+         <children>
+            <HBox spacing="10.0">
+               <children>
+                  <TextField fx:id="nevTextField" maxWidth="500.0" promptText="Játékos neve..." HBox.hgrow="ALWAYS">
+                     <font>
+                        <Font size="14.0" />
+                     </font>
+                  </TextField>
+                  <Label text="Pozició:">
+                     <font>
+                        <Font size="14.0" />
+                     </font></Label>
+                  <ComboBox fx:id="poziComboBox" prefWidth="150.0" />
+               </children>
+            </HBox>
+            <HBox spacing="10.0">
+               <children>
+                  <Button fx:id="szuresButton" maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#onSzuresClicked" text="Szűrés" HBox.hgrow="ALWAYS">
+                     <font>
+                        <Font size="14.0" />
+                     </font>
+                  </Button>
+                  <Button fx:id="alapButton" maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#onAlapClicked" text="Alaphelyzet" HBox.hgrow="ALWAYS">
+                     <font>
+                        <Font size="14.0" />
+                     </font>
+                  </Button>
+               </children>
+            </HBox>
+         </children>
+      </VBox>
+      <ListView fx:id="jatekosListView" prefHeight="200.0" prefWidth="200.0" />
+      <Label fx:id="betoltesLabel" text="Találatok száma: 0" />
+   </children>
+
+</VBox>

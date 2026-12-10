@@ -1,0 +1,36 @@
+Cristiano Ronaldo;Portugália;Középcsatár;988
+Lionel Messi;Argentína;Jobb szélső;937
+Romário;Brazília;Középcsatár;756
+Robert Lewandowski;Lengyelország;Középcsatár;711
+Luis Suárez;Uruguay;Középcsatár;617
+Zlatan Ibrahimović;Svédország;Középcsatár;561
+Harry Kane;Anglia;Középcsatár;529
+Karim Benzema;Franciaország;Középcsatár;524
+Hugo Sánchez;Mexikó;Középcsatár;506
+Zico;Brazília;Támadó középpályás;501
+Edinson Cavani;Uruguay;Középcsatár;465
+Edin Džeko;Bosznia-Hercegovina;Középcsatár;460
+Neymar;Brazília;Bal szélső;455
+Hulk;Brazília;Középcsatár;454
+Kylian Mbappé;Franciaország;Középcsatár;452
+Rivaldo;Brazília;Támadó középpályás;446
+Raúl;Spanyolország;Középcsatár;432
+David Villa;Spanyolország;Középcsatár;427
+Samuel Eto'o;Kamerun;Középcsatár;427
+Sergio Agüero;Argentína;Középcsatár;426
+Ronaldo Nazário;Brazília;Középcsatár;414
+Thierry Henry;Franciaország;Középcsatár;411
+Klaas-Jan Huntelaar;Hollandia;Középcsatár;409
+Romelu Lukaku;Belgium;Középcsatár;408
+Pierre-Emerick Aubameyang;Gabon;Középcsatár;406
+Mohamed Salah;Egyiptom;Jobb szélső;405
+Robbie Keane;Írország;Középcsatár;393
+Víctor Hugo Antelo;Bolívia;Középcsatár;392
+Andrij Sevcsenko;Ukrajna;Középcsatár;391
+Alan Shearer;Anglia;Középcsatár;382
+Luís Fabiano;Brazília;Középcsatár;381
+Ricardo Oliveira;Brazília;Középcsatár;381
+Ruud van Nistelrooy;Hollandia;Középcsatár;378
+Gonzalo Higuaín;Argentína;Középcsatár;366
+Wayne Rooney;Anglia;Középcsatár;366
+Erling Haaland;Norvégia;Középcsatár;360
